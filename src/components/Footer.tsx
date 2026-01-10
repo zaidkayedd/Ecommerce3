@@ -96,7 +96,7 @@ export default function Footer() {
 
         <div className="mt-12 pt-8 border-t border-gray-200">
           <p className="text-center text-sm text-gray-500">
-            © {new Date().getFullYear()} LuxeStore. All rights reserved.
+            © {new Date().getFullYear()} LuxeStore. Developed by Artl Studio, LLC.
           </p>
         </div>
       </div>
